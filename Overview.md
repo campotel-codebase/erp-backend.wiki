@@ -6,8 +6,7 @@ _the list below are manage by our docker container_
 2. [MailDev](https://maildev.github.io/maildev/)
 
 ## Database 
-- **MYSQL SERVER DATABASE**
-- for local development we uses  mysql server express edition 
+- **MYSQL SERVER DATABASE** (EXPRESS EDITION)
 
 ##  Server side
 - **Express js** _( using typescripts )_
